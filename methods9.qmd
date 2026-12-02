@@ -1,0 +1,12 @@
+---
+title: Methods 9
+author: John Dong
+format: pdf
+---
+
+# 1
+
+```{r}
+
+```
+
